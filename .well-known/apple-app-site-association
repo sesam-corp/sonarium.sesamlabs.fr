@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "QCW7F4FQCZ.fr.sesamlabs.sonarium"
+        ],
+        "components": [
+          {
+            "/": "/lesson/*"
+          },
+          {
+            "/": "/pass"
+          },
+          {
+            "/": "/support"
+          }
+        ]
+      }
+    ]
+  }
+}

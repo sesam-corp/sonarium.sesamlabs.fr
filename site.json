@@ -1,0 +1,13 @@
+{
+  "$comment": "Facts of this product the legal templates (docs/legal/templates) and the site chrome need and the brand pack does not carry; scripts/site/build.ts reads it. draft: true would keep the draft banner on the legal pages (nothing publishes while a placeholder remains). legal_updated_en is the date the English pages show. No admob_publisher_id: Sonarium shows no ads (spec 70 decision 9), so no app-ads.txt, no ads_age and the legal templates' no-ads blocks. school_subject: false keeps their no-school blocks: a pastime, no teachers or school programme.",
+  "locales": [
+    "en",
+    "fr"
+  ],
+  "premium_name": "Sonarium Premium",
+  "min_age": "13",
+  "school_subject": false,
+  "legal_updated": "22 décembre 2026",
+  "draft": false,
+  "legal_updated_en": "22 December 2026"
+}
