@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "fr.sesamlabs.sonarium",
+      "sha256_cert_fingerprints": [
+        "9E:2A:D7:99:92:21:B5:A7:3F:4C:22:38:99:FB:77:F9:F1:C4:23:1A:AB:0F:AE:8C:66:B7:42:31:70:70:E3:BA"
+      ]
+    }
+  }
+]
